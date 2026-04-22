@@ -1,0 +1,16 @@
+import disciplinas.*
+
+describe "Probamos que las disciplinas nos saben decir su presupuestoBase" {
+  test "tenis al inicio vale 215" {
+    assert.equals(215,tenis.presupuestoBase())
+  }
+  test "tenis si ahora tiene 10 hinchas, su presupuesto pasa a ser 230" {
+    tenis.cantidadDeHinchas(10)
+    assert.equals(230, tenis.presupuestoBase())
+  }
+
+  test "judo al inicio tiene un ppto de 480" {
+    assert.equals(3*160,judo.presupuestoBase())
+  }
+  
+}
