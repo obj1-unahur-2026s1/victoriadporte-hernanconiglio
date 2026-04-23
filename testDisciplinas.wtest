@@ -1,0 +1,8 @@
+import disciplinas.*
+
+describe "Test de los metodos polimórficos de las disciplinas" {
+  test "El presupuesto de Tenis es inicialmente 215" {
+    assert.equals(215,tenis.presupuesto())
+  }
+
+}
